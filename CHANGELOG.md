@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 ### Removed
 
+## [v0.2.4] - 2026-12-16
+
+### Added
+- LICENSE file (BSD-3-Clause) and SPDX headers
+### Changed
+- Replace the human_bytes helper taken from Stack Overflow with an own
+  implementation
+### Removed
+
 ## [v0.2.2] - 2023-07-28
 
 ### Changed

@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: BSD-3-Clause
 
 """
 Author   : Emanuel Haupt <ehaupt@FreeBSD.org>
 Purpose  : Find the fastest pkg mirror
-License  : BSD3CLAUSE
+License  : BSD-3-Clause (see LICENSE)
 """
 
 import argparse
